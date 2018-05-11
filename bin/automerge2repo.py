@@ -45,6 +45,9 @@ def main():
         f.write('\n')
 
         for repo_id in sorted(repos.keys()):
+            if repo_id == 'baseline':
+                continue
+
             f.write('<project remote="%s" name="%s" revision="%s" path="repos/%s"/>\n' % \
                     (repos[repo_id][0], repos[repo_id][1], repos[repo_id][2], repo_id))
 
