@@ -209,3 +209,5 @@ spec@glsl-1.30@execution@vs-texturelod-miplevels
 spec@glsl-1.30@execution@vs-texturelod-miplevels-2
 spec@glsl-1.30@execution@vs-texturelod-miplevels-biased
 spec@nv_conditional_render@copytexsubimage
+spec@arb_shading_language_420pack@execution@aggregate-initializer-sized-array
+spec@arb_shader_atomic_counter_ops@execution@all_touch_test
