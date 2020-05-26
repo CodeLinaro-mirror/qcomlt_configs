@@ -102,7 +102,9 @@ git.linaro.org so that we all have read/write access to all branches
 Running automerge locally
 -------------------------
 
-TBD.
+Please check the main automerge README file for instructions to get
+started and use the tool locally, see
+https://git.linaro.org/power/automerge.git/tree/README.
 
 CI tests
 --------
