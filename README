@@ -3,7 +3,7 @@ Qualcomm Landing Team automerge and integration branch
 
 The QCOM LT main development branch is called
 integration-linux-qcomlt, and it can be found here:
-https://git.linaro.org/landing-teams/working/qualcomm/kernel.git/log/?h=integration-linux-qcomlt
+https://git.codelinaro.org/linaro/qcomlt/kernel/-/tree/integration-linux-qcomlt
 
 Automation tools are used to generate this branch.
 
@@ -21,9 +21,9 @@ List of relevant tools/trees
   Automerge tool (linux-next style)
 * https://git.linaro.org/ci/job/configs.git
   Linaro Jenkins configuration files
-* https://git.linaro.org/landing-teams/working/qualcomm/automerge-rrcache.git
+* https://git.codelinaro.org/linaro/qcomlt/automerge-rrcache.git
   QCOM LT git rerere cache
-* https://git.linaro.org/landing-teams/working/qualcomm/kernel-integration.git
+* https://git.codelinaro.org/linaro/qcomlt/kernel-integration.git
   History of previous integration branches
 
 List of relevant CI jobs
@@ -49,7 +49,7 @@ defconfig respectively.
 
 In case of build or merge failure, an email notification is sent to
 qcomlt-patches@lists.linaro.org. If both builds succeed then the
-branch called integration-linux-qcomlt is updated on git.linaro.org
+branch called integration-linux-qcomlt is updated on git.codelinaro.org
 (it is a git rebase / forced push).
 
 An archive of all previous integration branches can be found in the
@@ -60,7 +60,7 @@ QCOM LT automerge configuration file
 ------------------------------------
 
 The automerge configuration file for the QCOM LT CI can be found here:
-https://git.linaro.org/landing-teams/working/qualcomm/configs.git/tree/automerge-ci.conf.
+https://git.codelinaro.org/linaro/qcomlt/configs/-/blob/master/automerge-ci.conf.
 
 It is a list of branches that need to merged in order to produce the
 resulting integration branch. The baseline branch is the starting
@@ -78,7 +78,7 @@ configuration file is converted into a repo XML manifest file, and
 Jenkins uses this manifest file to detect changes in the developers'
 branches. The conversion is automated, and the resulting XML file is
 stored in the 'repo' branch,
-e.g. https://git.linaro.org/landing-teams/working/qualcomm/configs.git/tree/automerge-ci.xml?h=repo,
+e.g. https://git.codelinaro.org/linaro/qcomlt/configs/-/blob/repo/automerge-ci.xml,
 however this remains an implementation detail.
 
 Git rerere
